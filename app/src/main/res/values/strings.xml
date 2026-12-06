@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Aegis Net VPN</string>
+    <string name="tab_vpn">الرئيسية</string>
+    <string name="tab_proxies">البروكسيات</string>
+    <string name="tab_apps">التطبيقات</string>
+    <string name="tab_tools">الأدوات والسجل</string>
+    <string name="status_disconnected">غير متصل</string>
+    <string name="status_connected">متصل ومؤمّن</string>
+    <string name="btn_connect">اتصال بالـ VPN</string>
+    <string name="btn_disconnect">قطع الاتصال</string>
+    <string name="btn_fetch_proxies">بحث شامل</string>
+    <string name="search_apps_hint">ابحث عن تطبيق...</string>
+    <string name="select_all">تحديد الكل</string>
+    <string name="clear_all">إلغاء الكل</string>
+</resources>

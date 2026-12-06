@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_vpn"
+        android:icon="@drawable/ic_shield"
+        android:title="@string/tab_vpn" />
+    <item
+        android:id="@+id/nav_proxies"
+        android:icon="@drawable/ic_globe"
+        android:title="@string/tab_proxies" />
+    <item
+        android:id="@+id/nav_apps"
+        android:icon="@drawable/ic_apps"
+        android:title="@string/tab_apps" />
+    <item
+        android:id="@+id/nav_tools"
+        android:icon="@drawable/ic_tools"
+        android:title="@string/tab_tools" />
+</menu>
